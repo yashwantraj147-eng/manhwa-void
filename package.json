@@ -13,6 +13,6 @@
   },
   "dependencies": {
     "jszip": "^3.10.2",
-    "lucide": "^1.74.0"
+    "lucide": "^1.89.0"
   }
 }
